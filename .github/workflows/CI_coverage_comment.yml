@@ -37,6 +37,7 @@ on:
       - "Test / elasticsearch"
       - "Test / faiss"
       - "Test / falkordb"
+      - "Test / famulor"
       - "Test / fastembed"
       - "Test / firecrawl"
       - "Test / funasr"

@@ -170,6 +170,11 @@ integration:falkordb:
       - any-glob-to-any-file: "integrations/falkordb/**/*"
       - any-glob-to-any-file: ".github/workflows/falkordb.yml"
 
+integration:famulor:
+  - changed-files:
+      - any-glob-to-any-file: "integrations/famulor/**/*"
+      - any-glob-to-any-file: ".github/workflows/famulor.yml"
+
 integration:fastembed:
   - changed-files:
       - any-glob-to-any-file: "integrations/fastembed/**/*"

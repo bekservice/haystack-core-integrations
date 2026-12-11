@@ -1,0 +1,14 @@
+loaders:
+  - modules:
+      - haystack_integrations.tools.famulor.famulor_toolset
+      - haystack_integrations.tools.famulor.client
+    search_path: [../src]
+processors:
+  - type: filter
+    documented_only: true
+    skip_empty_modules: true
+renderer:
+  description: Famulor integration for Haystack
+  id: integrations-famulor
+  filename: famulor.md
+  title: Famulor
